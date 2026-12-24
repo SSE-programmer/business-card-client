@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 160 160">
+    <title>SSE</title>
+    <style>
+        /* Align the three bars to whole pixels on a 16px tab icon. */
+        @media (max-width: 16px) {
+            g { transform: translate(20px, 50px) skewX(-19deg); }
+        }
+    </style>
+    <rect width="160" height="160" rx="28" fill="#1b1b2c"/>
+    <g transform="translate(20 55) skewX(-19)" fill="#fff">
+        <path id="s" d="M42 0H15C6 0 0 6 0 16S6 31 15 31H26C32 31 32 38 26 38H6Q2 38 1 43L0 50H27C36 50 42 44 42 34S36 19 27 19H16C10 19 10 12 16 12H36Q40 12 41 7Z"/>
+        <use xlink:href="#s" x="49"/>
+        <path d="M104 0H138V6Q138 12 132 12H98V6Q98 0 104 0ZM104 38H138V44Q138 50 132 50H98V44Q98 38 104 38Z"/>
+        <path fill="#8285ff" d="M104 19H130V25Q130 31 124 31H98V25Q98 19 104 19Z"/>
+    </g>
+</svg>

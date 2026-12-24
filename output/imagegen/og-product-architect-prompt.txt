@@ -1,0 +1,5 @@
+Use case: text-localization. Edit target: the attached 1200x630 social share card. Preserve the same wide 1200:630 composition and the exact original right-hand photographic portrait unchanged. Only change the black job title text on the lavender grid on the left. Replace "Software Engineer" with exactly these three left-aligned lines in the same bold, near-black sans-serif, same left margin, 54 px size, generous leading:
+Product Architect
+& Full-Stack
+Software Engineer
+Keep the small "sse-programmer.com" domain pill at top left unchanged. Preserve all margins and the lavender grid pattern, portrait and monitors, colors, identity, pose, face, clothing, crop and dimensions. No other changes, no added text.

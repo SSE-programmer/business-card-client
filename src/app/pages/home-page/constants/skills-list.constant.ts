@@ -38,6 +38,8 @@ export const SKILLS_LIST: ISkill[] = [
     { name: 'Github Actions', level: 1 },
     { name: 'ESLint', level: 1 },
     { name: 'Three.js', level: 1 },
+    { name: 'Python', level: 1 },
+    { name: 'Litestar', level: 1 },
     { name: 'Storybook' },
     { name: 'Jira' },
     { name: 'Yougile' },

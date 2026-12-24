@@ -9,6 +9,20 @@
         max-width: min(100%, 1200px);
     }
 
+    .profile-role {
+        font-size: clamp(20px, 4vw, 30px);
+        text-wrap: balance;
+
+        span {
+            white-space: nowrap;
+        }
+    }
+
+    .profile-intro {
+        max-width: 62ch;
+        text-wrap: pretty;
+    }
+
     .avatar {
         width: 200px;
         height: auto;
